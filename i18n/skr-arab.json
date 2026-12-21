@@ -1,0 +1,19 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"bs-visualdiff-extension-description": "ݙو سودھاں دے وچ فرق دی فارمیٹ تھئی نمائش۔",
+	"bs-visualdiff-return-to-history": "تاریخ صفحے تے واپس ونڄو",
+	"bs-visualdiff-error-oldid-invalid": "ݙتی ڳئی بنیادی سودھ غلط ہے۔",
+	"bs-visualdiff-error-diff-invalid": "ݙتی ڳئی فرق سودھ غلط ہے۔",
+	"bs-visualdiff-popup-next": "اڳلی&nbsp;تبدیلی",
+	"bs-visualdiff-popup-prev": "پچھلی&nbsp;تبدیلی",
+	"bs-visualdiff-classicdiffengine-tab": "کلاسک",
+	"bs-visualdiff-htmldiffengine-tab": "بصری",
+	"bs-visualdiff-unifiedtextdiffengine-tab": "وکی متن",
+	"bs-visualdiff-removed-text": "ایہ حصہ ہٹایا ڳئے",
+	"bs-visualdiff-added-text": "ایہ حصہ رلایا ڳئے",
+	"bs-visualdiff-changed-text": "ایہ حصہ بدلیا ڳئے"
+}
